@@ -1,0 +1,34 @@
+=Welcome to The SpringLobby Project=
+
+
+SpringLobby is a free cross-platform lobby client for the "Spring RTS":http://springrts.com project.
+
+* [[Install|Download & install]]
+* [[UserDoc|Getting started]]
+* [[ScreenShots|Screenshots]]
+* [[FeaturesGoals|Features and goals]]
+* [[Buildbot|http://buildbot.springlobby.info/]]
+* [[Fan art|http://www.springlobby.info/temp/sl-variants/]]
+
+
+==Help Welcome==
+
+
+We warmly encourage you to:
+
+* [[Send patches|https://github.com/springlobby/springlobby]]
+* [[Contact|Contact the developers]]
+* [[Hack|Hack on SpringLobby]] <- developer documentation, how to contribute
+* [[Browse the source|https://github.com/springlobby/springlobby]]
+* [[I18n|Translate SpringLobby]]
+
+
+==Documentation==
+
+
+* [[UserDoc|User documentation]]
+
+==Wanted: Mac Developer==
+
+We would like to fix our OSX-specific bugs but none of the current devs have a mac, so we need a volunteer to maintain mac builds and fix few glitches. If you have some knowledge of c++ and are willing to contribute, don't hesitate to [[Contact|contact us]]! Also see [[MacOS]] for what we know already.
+
