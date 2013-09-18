@@ -1,0 +1,125 @@
+=Guide: Installing from Source=
+
+==Introduction==
+
+These instructions should work on linux and other unixes, including OS X. They will even work on windows, if you download some tools.
+
+
+==Tools==
+
+===OS X===
+
+OS X might not have any developer tools preinstalled, but you can get "Xcode Tools from Apple":http://developer.apple.com/opensource/tools/index.html, if you haven't already.
+
+Also, in order to install the various dependencies of the project (see below), we recommend you to install the latest version of MacPorts (www.macports.org), which is a package repository system (somewhat similar to debian's apt-get). See also [[MacOS]] and http://springrts.com/phpbb/viewtopic.php?f=65&t=23455
+
+===Windows===
+
+Windows does not have the necessary tools preinstalled, you need to get "MinGW and MSYS":http://www.mingw.org/ (the simplest option) or "Cygwin":http://www.cygwin.com/.
+
+
+==Software Dependencies==
+
+===Required===
+
+The following packages are *required* to compile SpringLobby.
+* wxWidgets >=2.8.0
+* a c++ compiler like g++
+* GNU Make
+* CMake
+* pkg-config
+* libcurl
+
+
+===Optional===
+
+The following software, while not required for a functional SpringLobby build, allow additional features.  Most people will want to have these installed.
+* libopenal
+* gettext
+
+
+==Download Source Tarball==
+
+Download the latest tarball: {{CurrentSL(gz,gzip)}} or {{CurrentSL(bz2,bzip2)}}
+
+After downloading, unpack the file and cd to the unpacked directory.
+
+
+==Configuring, Compiling and Installing==
+
+Configure, then compile; if you don't have (or don't want to install) libtorrent, gettext or the openAL libs, you can disable the integrated downloader and sound respectively with:
+
+<pre>
+cmake . -DOPTION_TRANSLATION_SUPPORT=OFF -DOPTION_SOUND=OFF 
+</pre>
+
+otherwise use:
+
+<pre>
+cmake .
+</pre>
+
+to start compiling (might take a couple of minutes):
+<pre>
+make
+</pre>
+
+The following command installs the program. It needs root / admin / super user rights, so do what is necessary on your platform to have them.
+
+<pre>
+make install
+</pre>
+
+
+==Building from Git==
+
+<pre>
+git clone --recursive git://github.com/springlobby/springlobby.git
+cd springlobby
+cmake .
+make
+make install
+</pre>
+
+If you would like to disable sound and torrents, replace cmake command above with:
+
+<pre>
+cmake -DOPTION_SOUND=OFF -DOPTION_TORRENT_SYSTEM=OFF .
+</pre>
+
+==Troubleshooting==
+
+
+If building the latest source doesn't work, take a look at "buildbot status page":http://buildbot.springlobby.info/waterfall and if there's a lot of red on the top of the page, the developers already know that the build is broken. If not, then you are welcome to submit a [/newticket?type=bug bug report] or [/newticket send a patch].
+Remember to attach full log of the command that failed, and from configure also.
+If not sure then [[Contact|contact developers]].
+
+
+==Note on Dependencies==
+
+
+Debian (and probably ubuntu) users can get the dependencies with:
+
+<pre>
+sudo apt-get install build-essential automake libwxgtk2.8-dev
+</pre>
+
+Gentoo users need:
+
+<pre>
+echo 'x11-libs/wxGTK X' >> /etc/portage/package.use
+emerge \>=x11-libs/wxGTK-2.8.0
+</pre>
+
+ Check the currently used version:
+
+
+<pre>
+eselect wxwidgets list
+</pre>
+
+Fedora 12 users need:
+
+<pre>
+yum install gcc-c++ cmake wxGTK-devel SDL_mixer-devel SDL_sound-devel rb_libtorrent-devel
+</pre>
