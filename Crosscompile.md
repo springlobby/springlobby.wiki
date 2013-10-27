@@ -17,7 +17,7 @@ compile mxe:
 ## compile springlobby
 clone springlobbies git repo and configure
 
-    git clone https://github.com/springlobby/springlobby/
+    git clone --recursive https://github.com/springlobby/springlobby/
     cd springlobby
     cmake -DCMAKE_TOOLCHAIN_FILE=../usr/i686-w64-mingw32/share/cmake/mxe-conf.cmake
 
