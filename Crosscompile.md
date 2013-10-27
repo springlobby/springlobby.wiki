@@ -10,9 +10,9 @@ edit settings.mk:
 
     MXE_TARGETS := i686-w64-mingw32
 
-compile mxe:
+compile mxe and required libs:
 
-    make wxwidgets
+    make wxwidgets curl boost
 
 ## compile springlobby
 clone springlobbies git repo and configure
