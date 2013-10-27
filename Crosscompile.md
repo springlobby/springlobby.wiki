@@ -1,4 +1,6 @@
-## Cross compile Springlobby for windows on linux
+We use [mxe](http://mxe.cc/) for crosscompiling springlobby. It is used on a buildbot to create the official builds of springlobby.
+
+## install mxe
 
     git clone -b master https://github.com/mxe/mxe.git
     cd mxe
@@ -12,6 +14,7 @@ compile mxe:
 
     make wxwidgets
 
+## compile springlobby
 clone springlobbies git repo and configure
 
     git clone https://github.com/springlobby/springlobby/
