@@ -94,12 +94,12 @@ The latest wxWidgets beta (2.9.x) seems now to compile correctly under Snow Leop
 ### Random Mac related issues
 
 
-*** if no application bundle is build SpringLobby is unable to get focus. AFAIK it is a "feature" of [[MacOS]] X and apple's permanent wontfix.
+*** if no application bundle is build SpringLobby is unable to get focus. AFAIK it is a "feature" of MacOS X and apple's permanent wontfix.
 *** there's no wxToggleButton in wxCarbon (yet?)
 *** unitsync loading is a big issue
 
 ### The other wiki page...
 
-[[CompileOnMac]] delete/keep/merge/link?
+
 
 *We welcome anybody who has tried building SpringLobby on Mac to add to this page.*
