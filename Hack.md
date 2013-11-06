@@ -7,3 +7,13 @@ or add a pre-commit hook like [this](https://github.com/spring/pr-downloader/blo
 Split commits! If you change logic and do format code, make two commits, one with the logic change(s) and one with format changes. Else reviewing code becomes impossible. Git allows to select which lines of a changed files are commited.
 
 [[CrossCompile]]
+
+## General hints
+
+Try to avoid platform specific #ifdefs, if its used to often many code will be untested as springlobby runs on (atm) three platforms. Its horrible to maintain such code.
+
+Don't call gui functions from threads, this will cause crashes / weird behaviour / bad bugs in most cases!
+
+Keep it simple, stupid. (KISS)
+
+Reuse existing code!
