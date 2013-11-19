@@ -218,6 +218,7 @@ springlobby is installed by
 # pacman -S springlobby
 </pre>
 
+There is also a [https://aur.archlinux.org/packages/springlobby-git/ springlobby-git] package in AUR if you want to run bleeding edge of springlobby.
 
 
 ==Exherbo==
