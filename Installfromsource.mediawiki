@@ -27,7 +27,7 @@ The following packages are *required* to compile SpringLobby.
 * a c++ compiler like g++
 * GNU Make
 * CMake
-* pkg-config
+* boost
 * libcurl
 
 
