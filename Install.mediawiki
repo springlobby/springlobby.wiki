@@ -12,16 +12,7 @@ Otherwise you can follow our [[InstallFromSource|from-source install guide]].
 
 ==Windows Binary==
 
-
-* Installing for first time
-
-Download the {{CurrentSL(zip,latest binary)}}
-
-Extract the zip file into a folder, run springlobby.exe.
-
-* Upgrading existing install
-
-Download the {{CurrentSL(zip,latest binary)}}
+Download the [http://www.springlobby.info/windows/latest.zip latest binary] (zip)
 
 Extract the zip file into the same folder where you have your existing install, overwriting any and all files of old the install.
 
