@@ -170,7 +170,7 @@ yum install springlobby
 
 ==openSUSE==
 
-Available at http://software.opensuse.org/package/springlobby via "One-Click-Install". For more details see also the "springlobby wiki page":https://en.opensuse.org/SpringLobby
+Available at http://software.opensuse.org/package/springlobby via "One-Click-Install". For more details see also the https://en.opensuse.org/SpringLobby wiki page.
 
 ==Mandriva==
 
