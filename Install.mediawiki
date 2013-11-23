@@ -168,28 +168,9 @@ Alternately, to install via the command line, simply use the "yum" package manag
 yum install springlobby
 </pre>
 
-==openSuse, Suse Linux, Fedora and Mandriva==
+==openSUSE==
 
-
-"Available package":http://software.opensuse.org/package/springlobby types: src, binary and debug
-
-
-Supported distributions / architectures :
-||Distribution||i586||x86_64||binary||source||debug||
-||openSuse 11.1||x||x||x||x||x||
-||openSuse 11||x||x||x||x||x||
-||openSuse 10.3||x||x||x||x||x||
-||openSuse 10.2||-||-||-||-||-||
-||Suse Linux Enterprise 10.0||-||-||-||-||-||
-||Fedora 9||x||x||x||x||x||
-||Fedora 8||x||x||x||x||x||
-||Mandriva 2008||x||x||x||x||x||
-||Mandriva 2007||-||-||-||-||-||
-
-
-
-For more details see also the "springlobby wiki page":https://en.opensuse.org/SpringLobby
-
+Available at http://software.opensuse.org/package/springlobby via "One-Click-Install". For more details see also the "springlobby wiki page":https://en.opensuse.org/SpringLobby
 
 ==Mandriva==
 
