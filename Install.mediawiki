@@ -81,7 +81,7 @@ your self. However it is not hard task. Building is easy by using
 Slackbuild scripts.
 
 For building Springlobby you need to compile and install dependencies. 
-Springlobby needs wxpython (or wxGTK), libtorrent-rasterbar, openAL 
+Springlobby needs wxpython (or wxGTK), libboost, openAL 
 packages. All of those can be found from www.slackbuilds.org.
 
 Read Slackbuild usage instructions from http://slackbuilds.org/howto/ if 
@@ -110,8 +110,6 @@ springlobby and all dependencies:
 [http://springlobby.info/slackware/springlobby-0.0.1.10292-i486-1leo.tgz springlobby-0.0.1.10292-i486-1leo.tgz (lobby itself)":http://overlays.gentoo.org/].
 
 "wxwidgets-2.8.7-i486-1gds.tgz (WX 2.8 series)":http://springlobby.info/slackware/wxwidgets-2.8.7-i486-1gds.tgz
-
-"libtorrent_rasterbar-0.13.1-i486-1leo.tgz (lib to get the amazing torrent subsystem working)":http://springlobby.info/slackware/libtorrent_rasterbar-0.13.1-i486-1leo.tgz
 
 "icu-3.8.1-i486-1gds.tgz (for boost)":http://springlobby.info/slackware/icu-3.8.1-i486-1gds.tgz
 
