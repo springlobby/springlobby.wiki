@@ -84,7 +84,7 @@ make install
 If you would like to disable sound and torrents, replace cmake command above with:
 
 <pre>
-cmake -DOPTION_SOUND=OFF -DOPTION_TORRENT_SYSTEM=OFF .
+cmake -DOPTION_SOUND=OFF
 </pre>
 
 ==Troubleshooting==
@@ -101,7 +101,7 @@ If not sure then [[Contact|contact developers]].
 Debian (and probably ubuntu) users can get the dependencies with:
 
 <pre>
-sudo apt-get install build-essential automake libwxgtk2.8-dev
+sudo apt-get install build-essential cmake libwxgtk2.8-dev libcurl4-openssl-dev libboost1.53-dev
 </pre>
 
 Gentoo users need:
@@ -121,5 +121,5 @@ eselect wxwidgets list
 Fedora 12 users need:
 
 <pre>
-yum install gcc-c++ cmake wxGTK-devel SDL_mixer-devel SDL_sound-devel rb_libtorrent-devel
+yum install gcc-c++ cmake wxGTK-devel SDL_mixer-devel SDL_sound-devel libcurl-devel
 </pre>
