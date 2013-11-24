@@ -40,14 +40,14 @@ The following software, while not required for a functional SpringLobby build, a
 
 ==Download Source Tarball==
 
-Download the latest tarball: {{CurrentSL(gz,gzip)}} or {{CurrentSL(bz2,bzip2)}}
+Download the latest tarball: http://github.com/springlobby/springlobby/tarball/master
 
 After downloading, unpack the file and cd to the unpacked directory.
 
 
 ==Configuring, Compiling and Installing==
 
-Configure, then compile; if you don't have (or don't want to install) libtorrent, gettext or the openAL libs, you can disable the integrated downloader and sound respectively with:
+Configure, then compile; if you don't have (or don't want to install) gettext or the openAL libs, you can disable with:
 
 <pre>
 cmake . -DOPTION_TRANSLATION_SUPPORT=OFF -DOPTION_SOUND=OFF 
@@ -81,7 +81,7 @@ make
 make install
 </pre>
 
-If you would like to disable sound and torrents, replace cmake command above with:
+If you would like to disable sound, replace cmake command above with:
 
 <pre>
 cmake -DOPTION_SOUND=OFF
@@ -90,7 +90,7 @@ cmake -DOPTION_SOUND=OFF
 ==Troubleshooting==
 
 
-If building the latest source doesn't work, take a look at "buildbot status page":http://buildbot.springlobby.info/waterfall and if there's a lot of red on the top of the page, the developers already know that the build is broken. If not, then you are welcome to submit a [/newticket?type=bug bug report] or [/newticket send a patch].
+If building the latest source doesn't work, take a look at "buildbot status page":http://buildbot.springlobby.info/waterfall and if there's a lot of red on the top of the page, the developers already know that the build is broken. If not, then you are welcome to submit a [https://github.com/springlobby/springlobby/issues/new bug report send a patch].
 Remember to attach full log of the command that failed, and from configure also.
 If not sure then [[Contact|contact developers]].
 
