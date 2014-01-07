@@ -17,3 +17,5 @@ Don't call gui functions from threads, this will cause crashes / weird behaviour
 Keep it simple, stupid. (KISS)
 
 Reuse existing code!
+
+[[Featuresgoals]]
