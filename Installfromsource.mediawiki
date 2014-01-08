@@ -29,6 +29,7 @@ The following packages are *required* to compile SpringLobby.
 * CMake
 * boost
 * libcurl
+* alure
 
 
 ===Optional===
@@ -36,7 +37,7 @@ The following packages are *required* to compile SpringLobby.
 The following software, while not required for a functional SpringLobby build, allow additional features.  Most people will want to have these installed.
 * libopenal
 * gettext
-
+* doxygen
 
 ==Download Source Tarball==
 
@@ -101,7 +102,7 @@ If not sure then [[Contact|contact developers]].
 Debian (and probably ubuntu) users can get the dependencies with:
 
 <pre>
-sudo apt-get install build-essential cmake libwxgtk2.8-dev libcurl4-openssl-dev libboost1.53-dev
+sudo apt-get install build-essential cmake libwxgtk2.8-dev libcurl4-openssl-dev libboost1.53-dev libalure-dev
 </pre>
 
 Gentoo users need:
