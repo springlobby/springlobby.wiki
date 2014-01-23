@@ -102,7 +102,7 @@ If not sure then [[Contact|contact developers]].
 Debian (and probably ubuntu) users can get the dependencies with:
 
 <pre>
-sudo apt-get install build-essential cmake libwxgtk2.8-dev libcurl4-openssl-dev libboost1.53-dev libalure-dev
+sudo apt-get install build-essential cmake libwxgtk2.8-dev libcurl4-openssl-dev libboost1.53-dev libalure-dev libboost-thread-dev libboost-filesystem-dev libboost-system-dev libpng12-dev
 </pre>
 
 Gentoo users need:
