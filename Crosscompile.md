@@ -8,7 +8,7 @@ We use [mxe](http://mxe.cc/) for crosscompiling springlobby. It is used on a bui
 
 edit settings.mk:
 
-    MXE_TARGETS := i686-w64-mingw32
+    MXE_TARGETS := i686-w64-mingw32.static
 
 compile mxe and required libs:
 
