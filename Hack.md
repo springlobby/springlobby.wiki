@@ -18,4 +18,6 @@ Keep it simple, stupid. (KISS)
 
 Reuse existing code!
 
+Try to avoid c++ templates, they mostly cause problems (not all compilers support them probably, see wxWidgets guidelines for example: http://www.wxwidgets.org/develop/coding-guidelines/)
+
 [[Featuresgoals]]
