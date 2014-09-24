@@ -123,8 +123,8 @@ emerge \>=x11-libs/wxGTK-2.8.0
 eselect wxwidgets list
 </pre>
 
-Fedora 12 users need:
+Fedora 20 users need:
 
 <pre>
-yum install gcc-c++ cmake wxGTK-devel SDL_mixer-devel SDL_sound-devel libcurl-devel
+yum install gcc-c++ cmake boost-devel wxGTK-devel SDL_mixer-devel SDL_sound-devel libcurl-devel libnotify-devel alure-devel
 </pre>
