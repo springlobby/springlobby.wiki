@@ -126,5 +126,5 @@ eselect wxwidgets list
 Fedora 20 users need:
 
 <pre>
-yum install gcc-c++ cmake boost-devel wxGTK-devel SDL_mixer-devel SDL_sound-devel libcurl-devel libnotify-devel alure-devel
+yum install gcc-c++ cmake boost-devel wxGTK-devel libcurl-devel libnotify-devel alure-devel
 </pre>
