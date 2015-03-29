@@ -1,6 +1,6 @@
 ## Code style
-Use [astyle](http://astyle.sourceforge.net/) to format your code:
-`astyle --style=linux --indent=force-tab`
+Use [clang-format](http://clang.llvm.org/docs/ClangFormat.html) to format your code:
+`clang-format -i sourcefile.cpp`
 or add a pre-commit hook like [this](https://github.com/springlobby/springlobby/blob/master/git-hooks/pre-commit)
 
 ## git hints
