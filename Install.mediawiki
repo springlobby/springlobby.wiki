@@ -32,7 +32,10 @@ sudo add-apt-repository ppa:spring/ppa
 sudo apt-get update
 sudo apt-get install springlobby
 </pre>
-
+spring requires sdl-2 installed:
+<pre>
+sudo apt-get install libsdl2-2.0-0
+</pre>
 
 ==MacOSX==
 
