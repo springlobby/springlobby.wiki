@@ -149,17 +149,23 @@ sudo aptitude update
 sudo aptitude install springlobby
 </pre>
 
-==Fedora 10==
+==Fedora==
 
 As of the 28th March 2009, springlobby is now in the stable fedora repository. This does not include maps or mods, which must be obtained manually.
 
-To install, use the graphical package manager (Applications > Add/Remove Software), then select "springlobby".
+To install, use the graphical package manager. Package name is "springlobby".
 
-Alternately, to install via the command line, simply use the "yum" package manager by executing the following command as root.
+Alternately, to install via the command line, simply use the package manager by executing the following command as root.
+
+Fedora 10 - 22:
 <pre>
-yum install springlobby
+sudo yum install springlobby
 </pre>
 
+Fedora 23+:
+<pre>
+sudo dnf install springlobby
+</pre>
 ==openSUSE==
 
 Available at http://software.opensuse.org/package/springlobby via "One-Click-Install". For more details see also the https://en.opensuse.org/SpringLobby wiki page.
