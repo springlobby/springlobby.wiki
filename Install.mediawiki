@@ -39,7 +39,7 @@ sudo apt-get install libsdl2-2.0-0
 
 ==MacOSX==
 
-Please follow this "thread":http://springrts.com/phpbb/viewtopic.php?f=65&t=23455 over on the SpringRTS forums. If you encounter any problems those should be reported there too.
+Please follow this "thread":https://springrts.com/phpbb/viewtopic.php?f=65&t=32970 over on the SpringRTS forums. If you encounter any problems those should be reported there too.
 
 
 ==Gentoo==
