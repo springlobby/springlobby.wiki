@@ -128,3 +128,9 @@ Fedora 20 users need:
 <pre>
 yum install gcc-c++ cmake boost-devel wxGTK-devel libcurl-devel libnotify-devel alure-devel
 </pre>
+
+Windows users need:
+
+<pre>
+git clone -b "alure-1.x" git://repo.or.cz/alure.git alure-1.x
+</pre>
