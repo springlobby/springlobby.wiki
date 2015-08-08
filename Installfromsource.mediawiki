@@ -23,7 +23,7 @@ Windows does not have the necessary tools preinstalled, you need to get "MinGW a
 ===Required===
 
 The following packages are *required* to compile SpringLobby.
-* wxWidgets >=2.8.0
+* wxWidgets >=2.9.0
 * a c++ compiler like g++
 * GNU Make
 * CMake
