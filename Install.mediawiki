@@ -58,7 +58,7 @@ Note: /usr/portage/local/layman/make.conf is created AFTER you added the first o
 
 When layman is installed:
 <pre>
-layman -f -a Spring -o 'http://springrts.com/dl/overlays.xml'
+layman -f -a Spring -o 'https://raw.githubusercontent.com/springlobby/overlay/master/overlays.xml'
 echo "games-strategy/spring ~x86" >> /etc/portage/package.keywords
 echo "games-util/springlobby ~x86" >> /etc/portage/package.keywords
 echo "x11-libs/wxGTK X" >> /etc/portage/package.use
