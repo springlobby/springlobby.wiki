@@ -52,13 +52,12 @@ We have a portage overlay, so installation is very convenient. The same overlay 
 If you don't have layman installed:
 <pre>
 emerge layman
-echo "source /usr/portage/local/layman/make.conf" >> /etc/make.conf
 </pre>
-Note: /usr/portage/local/layman/make.conf is created AFTER you added the first overlay!
 
 When layman is installed:
 <pre>
-layman -f -a Spring -o 'https://raw.githubusercontent.com/springlobby/overlay/master/overlays.xml'
+layman -f -a spring -o 'https://raw.githubusercontent.com/springlobby/overlay/master/overlays.xml'
+echo "source /usr/portage/local/layman/make.conf" >> /etc/make.conf
 echo "games-strategy/spring ~x86" >> /etc/portage/package.keywords
 echo "games-util/springlobby ~x86" >> /etc/portage/package.keywords
 echo "x11-libs/wxGTK X" >> /etc/portage/package.use
