@@ -45,7 +45,7 @@ The following software, while not required for a functional SpringLobby build, a
 
 ==Download Source Tarball==
 
-Download the latest tarball: http://github.com/springlobby/springlobby/tarball/master
+Download the latest tarball: http://springlobby.info/
 
 After downloading, unpack the file and cd to the unpacked directory.
 
