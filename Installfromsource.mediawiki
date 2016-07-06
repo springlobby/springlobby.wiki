@@ -30,8 +30,7 @@ The following packages are *required* to compile SpringLobby.
 * boost (thread, system, filesystem)
 * libcurl (linux packages *libcurl3* & *libcurl4-dev* (as of summer 2014))
 * libpng (linux packages *libpng12-0* & *libpng12-dev* (as of summer 2014))
-* alure
-
+* alure (no more required if sound disabled with: -DOPTION_SOUND=OFF)
 
 ===Optional===
 
