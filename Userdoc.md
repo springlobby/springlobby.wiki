@@ -2,7 +2,7 @@
 
 This Guide is written for people who have never made use of the Spring-RTS platform. It is taken for granted that you have already visited http://springrts.com/ and installed the Spring software package suitable to your operating system. 
 
-An alternative guide which also covers installation can be found here: https://springrts.com/phpbb/viewtopic.php?f=92&p=580537#p580537
+An alternative guide which covers installation as well as how to use the lobby can be found here: https://springrts.com/phpbb/viewtopic.php?f=92&p=580537#p580537
  
 #Getting Started
 
