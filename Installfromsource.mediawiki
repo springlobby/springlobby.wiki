@@ -78,7 +78,7 @@ make install
 ==Building from Git==
 
 <pre>
-git clone --recursive git://github.com/springlobby/springlobby.git
+git clone --recursive https://github.com/springlobby/springlobby.git
 cd springlobby
 cmake .
 make
