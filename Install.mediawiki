@@ -12,7 +12,7 @@ Otherwise you can follow our [[InstallFromSource|from-source install guide]].
 
 ==Windows Binary==
 
-Download the [http://www.springlobby.info/windows/latest.zip latest binary] (zip)
+Download the [https://springlobby.info/windows/latest.zip latest binary] (zip)
 
 Extract the zip file into the same folder where you have your existing install, overwriting any and all files of old the install.
 
@@ -94,7 +94,7 @@ If you have problems to build these packages or springlobby package make
 sure you have installed all libraries coming with Slackware).
 
 After dependency packages are built and installed you can download 
-springlobby slackbuild from here http://springlobby.info/slackware/springlobby.tar.gz. Build 
+springlobby slackbuild from here https://springlobby.info/slackware/springlobby.tar.gz. Build 
 and install it by the same way that you did for dependency packages.
 
 When you have installed this fresh springlobby package you are ready to 
@@ -110,13 +110,13 @@ Due the dynamic changes of package versions i've picked the "correct" versions o
 
 springlobby and all dependencies:
 
-[http://springlobby.info/slackware/springlobby-0.0.1.10292-i486-1leo.tgz springlobby-0.0.1.10292-i486-1leo.tgz (lobby itself)":http://overlays.gentoo.org/].
+[https://springlobby.info/slackware/springlobby-0.0.1.10292-i486-1leo.tgz springlobby-0.0.1.10292-i486-1leo.tgz (lobby itself)":http://overlays.gentoo.org/].
 
-"wxwidgets-2.8.7-i486-1gds.tgz (WX 2.8 series)":http://springlobby.info/slackware/wxwidgets-2.8.7-i486-1gds.tgz
+"wxwidgets-2.8.7-i486-1gds.tgz (WX 2.8 series)":https://springlobby.info/slackware/wxwidgets-2.8.7-i486-1gds.tgz
 
-"icu-3.8.1-i486-1gds.tgz (for boost)":http://springlobby.info/slackware/icu-3.8.1-i486-1gds.tgz
+"icu-3.8.1-i486-1gds.tgz (for boost)":https://springlobby.info/slackware/icu-3.8.1-i486-1gds.tgz
 
-"boost-1.34.1-i486-2gds.tgz (boost required now...)":http://springlobby.info/slackware/boost-1.34.1-i486-2gds.tgz
+"boost-1.34.1-i486-2gds.tgz (boost required now...)":https://springlobby.info/slackware/boost-1.34.1-i486-2gds.tgz
 
 when got all .tgz files use xterm and cd inside the directory containing all tgz's and do:
 
