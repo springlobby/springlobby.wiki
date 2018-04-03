@@ -1,12 +1,12 @@
-#SpringLobby User's Guide
+# SpringLobby User's Guide
 
 This Guide is written for people who have never made use of the Spring-RTS platform. It is taken for granted that you have already visited http://springrts.com/ and installed the Spring software package suitable to your operating system. 
 
 An alternative guide which covers installation as well as how to use the lobby can be found here: https://springrts.com/phpbb/viewtopic.php?f=92&p=580537#p580537
  
-#Getting Started
+# Getting Started
 
-##Online Multiplayer
+## Online Multiplayer
 
 To start discovering the interesting and exciting diversity of games you can play over the internet with different players from all over the world using the Spring-RTS engine you need a lobby client. A lobby client is a piece of software that configures the Spring-RTS engine to use the right maps, mods and to connect to the right server. On top of that a lobby client allows you to interact with your fellow player before you start playing. Springlobby is such a lobby client and it uses a Graphical User Interface that will help you find the right game. So let's get gaming. 
 
