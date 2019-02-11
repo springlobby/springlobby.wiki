@@ -18,6 +18,15 @@ Extract the zip file into the same folder where you have your existing install, 
 
 Your user settings, which are stored separately, will not be overwritten.
 
+==Linux Snap==
+
+Most modern linux distributions support snaps installs. If you have snapd installed, you can simply install springlobby with the following command:
+
+<pre>
+sudo snap install springlobby-nsg
+</pre>
+
+https://snapcraft.io/springlobby-nsg
 
 ==Ubuntu==
 
