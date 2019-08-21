@@ -45,7 +45,7 @@ The following software, while not required for a functional SpringLobby build, a
 
 ===Specific OS commands===
 
-====Debian 10 (Buster)====
+====Debian 10====
 
 This will probably also work for Ubuntu and other Debian-based systems:
 ```
