@@ -47,9 +47,33 @@ The following software, while not required for a functional SpringLobby build, a
 
 ====Debian 10 (Buster)====
 
-Please add to this wiki page the wxWidgets package and any other missing dependencies you encounter:
+This will probably also work for Ubuntu and other Debian-based systems:
 ```
-sudo apt install build-essential libboost-thread-dev libboost-system-dev libboost-filesystem-dev libcurl4-gnutls-dev libpng-dev libalure-dev 
+sudo apt install build-essential cmake libwxgtk3.0-dev libssl-dev libboost-thread-dev libboost-system-dev libboost-filesystem-dev libcurl4-openssl-dev libpng-dev libalure-dev
+```
+
+====Gentoo====
+```
+echo 'x11-libs/wxGTK X' >> /etc/portage/package.use
+emerge \>=x11-libs/wxGTK-2.8.0
+```
+
+Check the currently used version:
+
+```
+eselect wxwidgets list
+```
+
+====Fedora 20====
+
+```
+yum install gcc-c++ cmake boost-devel wxGTK-devel libcurl-devel libnotify-devel alure-devel openssl-devel
+```
+
+====Windows====
+
+```
+git clone -b "alure-1.x" git://repo.or.cz/alure.git alure-1.x
 ```
 
 ==Download Source Tarball==
@@ -63,43 +87,42 @@ After downloading, unpack the file and cd to the unpacked directory.
 
 Configure, then compile; if you don't have (or don't want to install) gettext or the openAL libs, you can disable with:
 
-<pre>
+```
 cmake . -DOPTION_TRANSLATION_SUPPORT=OFF -DOPTION_SOUND=OFF 
-</pre>
+```
 
 otherwise use:
 
-<pre>
+```
 cmake .
-</pre>
+```
 
 to start compiling (might take a couple of minutes):
-<pre>
+```
 make
-</pre>
+```
 
 The following command installs the program. It needs root / admin / super user rights, so do what is necessary on your platform to have them.
 
-<pre>
+```
 make install
-</pre>
-
+```
 
 ==Building from Git==
 
-<pre>
+```
 git clone --recursive https://github.com/springlobby/springlobby.git
 cd springlobby
 cmake .
 make
 make install
-</pre>
+```
 
 If you would like to disable sound, replace cmake command above with:
 
-<pre>
+```
 cmake -DOPTION_SOUND=OFF
-</pre>
+```
 
 ==Troubleshooting==
 
@@ -108,38 +131,3 @@ If building the latest source doesn't work, take a look at "buildbot status page
 Remember to attach full log of the command that failed, and from configure also.
 If not sure then [[Contact|contact developers]].
 
-
-==Note on Dependencies==
-
-
-Debian (and probably ubuntu) users can get the dependencies with:
-
-<pre>
-sudo apt-get install build-essential cmake libwxgtk3.0-dev libcurl4-openssl-dev libalure-dev libboost-thread-dev libboost-filesystem-dev libboost-system-dev libpng12-dev libssl-dev
-</pre>
-
-Gentoo users need:
-
-<pre>
-echo 'x11-libs/wxGTK X' >> /etc/portage/package.use
-emerge \>=x11-libs/wxGTK-2.8.0
-</pre>
-
- Check the currently used version:
-
-
-<pre>
-eselect wxwidgets list
-</pre>
-
-Fedora 20 users need:
-
-<pre>
-yum install gcc-c++ cmake boost-devel wxGTK-devel libcurl-devel libnotify-devel alure-devel openssl-devel
-</pre>
-
-Windows users need:
-
-<pre>
-git clone -b "alure-1.x" git://repo.or.cz/alure.git alure-1.x
-</pre>
