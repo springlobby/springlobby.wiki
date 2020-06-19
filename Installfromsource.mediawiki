@@ -127,7 +127,7 @@ cmake -DOPTION_SOUND=OFF
 ==Troubleshooting==
 
 
-If building the latest source doesn't work, take a look at "buildbot status page":http://buildbot.springlobby.info/waterfall and if there's a lot of red on the top of the page, the developers already know that the build is broken. If not, then you are welcome to submit a [https://github.com/springlobby/springlobby/issues/new bug report send a patch].
+If building the latest source doesn't work, take a look at "buildbot status page":https://springlobby.springrts.com/buildbot/ and if there's a lot of red on the top of the page, the developers already know that the build is broken. If not, then you are welcome to submit a [https://github.com/springlobby/springlobby/issues/new bug report send a patch].
 Remember to attach full log of the command that failed, and from configure also.
 If not sure then [[Contact|contact developers]].
 
