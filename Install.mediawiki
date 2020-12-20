@@ -18,7 +18,7 @@ Extract the zip file into the same folder where you have your existing install, 
 
 Your user settings, which are stored separately, will not be overwritten.
 
-===Flatpak===
+==Flatpak==
 
 Most modern linux distributions support flatpak installs. If you have flatpak installed, you can simply install springlobby with the following command:
 
