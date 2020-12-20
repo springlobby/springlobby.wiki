@@ -18,7 +18,18 @@ Extract the zip file into the same folder where you have your existing install, 
 
 Your user settings, which are stored separately, will not be overwritten.
 
-==Linux Snap==
+===Flatpak===
+
+Most modern linux distributions support flatpak installs. If you have flatpak installed, you can simply install springlobby with the following command:
+
+<pre>
+flatpak install flathub com.springrts.SpringLobby
+</pre>
+
+https://flathub.org/apps/details/com.springrts.SpringLobby
+
+
+==Snap==
 
 Most modern linux distributions support snaps installs. If you have snapd installed, you can simply install springlobby with the following command:
 
