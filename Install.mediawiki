@@ -12,7 +12,7 @@ Otherwise you can follow our [[InstallFromSource|from-source install guide]].
 
 ==Windows Binary==
 
-Download the [https://springlobby.info/windows/latest.zip latest binary] (zip)
+Download the [https://springlobby.springrts.com/ latest binary] (zip)
 
 Extract the zip file into the same folder where you have your existing install, overwriting any and all files of old the install.
 
