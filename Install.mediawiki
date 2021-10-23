@@ -205,7 +205,7 @@ then this simple command will install the lobby:
 su root -c "urpmi springlobby"
 </pre>
 
-==ArchLinux==
+==Arch Linux==
 
 
 The community repository has to be active
