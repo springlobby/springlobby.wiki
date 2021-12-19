@@ -67,35 +67,24 @@ Please follow this "thread":https://springrts.com/phpbb/viewtopic.php?f=65&t=329
 
 ==Gentoo==
 
+Updated on 2021-12-19 as 'layman' is now superseded by 'eselect-repository' (see https://github.com/springlobby/springlobby/issues/999).
 
-* Install
+Use the Spring RTS Gentoo overlay (https://github.com/springlobby/overlay):
 
-We have a portage overlay, so installation is very convenient. The same overlay contains spring itself too. Maps, mods and lua scripts will come in the future.
-
-If you don't have layman installed:
-<pre>
-emerge layman
-echo "source /usr/portage/local/layman/make.conf" >> /etc/make.conf
-</pre>
-Note: /usr/portage/local/layman/make.conf is created AFTER you added the first overlay!
-
-When layman is installed:
-<pre>
-layman -f -a Spring -o 'https://raw.githubusercontent.com/springlobby/overlay/master/overlays.xml'
-echo "games-strategy/spring ~x86" >> /etc/portage/package.keywords
-echo "games-util/springlobby ~x86" >> /etc/portage/package.keywords
-echo "x11-libs/wxGTK X" >> /etc/portage/package.use
-emerge spring springlobby
-</pre>
-
-If layman or portage overlays are new to you, go see "* Upgrade
-
-<pre>
-layman -S
-emerge -u spring springlobby
-</pre>
-Note: Make sure the group "games" exists and your account belongs to that group and /usr/games is owned by root:games and the chmod is set correct!
-
+* If 'eselect-repository' is not installed: emerge eselect-repository
+* Add the 'spring' repository: 'eselect repository add spring git https://github.com/springlobby/overlay.git'
+* Optional: check the repository is now declared in '/etc/portage/repos.conf/eselect-repo.conf'
+* Update the repository: 'emerge --sync spring'
+* Optional: check the repository has been downloaded in '/var/db/repos/spring'
+* Unmask the 'spring' and 'springlobby' packages:
+```
+echo "games-strategy/spring ~x86" >> /etc/portage/package.accept_keywords
+echo "games-util/springlobby ~x86" >> /etc/portage/package.accept_keywords
+```
+* On non-desktop profiles: 'echo "x11-libs/wxGTK X" >> /etc/portage/package.use'
+* Now install the packages: 'emerge spring springlobby'
+* Check your account is member of the 'games' group in '/etc/group'
+* Check access rights to folder '/usr/games'
 
 ==Slackware 13==
 
