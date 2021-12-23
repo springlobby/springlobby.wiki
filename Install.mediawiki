@@ -67,12 +67,15 @@ Please follow this "thread":https://springrts.com/phpbb/viewtopic.php?f=65&t=329
 
 ==Gentoo==
 
-Updated on 2021-12-19 as 'layman' is now superseded by 'eselect-repository' (see https://github.com/springlobby/springlobby/issues/999).
+Changes:
+
+* 2021-12-19: 'layman' superseded by 'eselect-repository' (see https://github.com/springlobby/springlobby/issues/999)
+* 2021-12-23: 'spring' repository / overlay registered (see https://repos.gentoo.org/)
 
 Use the Spring RTS Gentoo overlay (https://github.com/springlobby/overlay):
 
-* If 'eselect-repository' is not installed: emerge eselect-repository
-* Add the 'spring' repository: 'eselect repository add spring git https://github.com/springlobby/overlay.git'
+* If 'eselect-repository' is not installed: 'emerge eselect-repository'
+* Enable the 'spring' repository: 'eselect repository enable spring'
 * Optional: check the repository is now declared in '/etc/portage/repos.conf/eselect-repo.conf'
 * Update the repository: 'emerge --sync spring'
 * Optional: check the repository has been downloaded in '/var/db/repos/spring'
