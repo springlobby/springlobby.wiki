@@ -67,7 +67,7 @@ Please follow this "thread":https://springrts.com/phpbb/viewtopic.php?f=65&t=329
 
 ==Gentoo==
 
-Use the Spring RTS Gentoo overlay (https://github.com/springlobby/overlay).
+Use the Spring RTS Gentoo overlay (https://github.com/spring/gentoo-overlay).
 
 ==Slackware 13==
 
