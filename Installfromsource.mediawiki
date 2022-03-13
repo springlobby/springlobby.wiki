@@ -52,6 +52,12 @@ This will probably also work for Ubuntu and other Debian-based systems:
 sudo apt install build-essential cmake libwxgtk3.0-dev libssl-dev libboost-thread-dev libboost-system-dev libboost-filesystem-dev libcurl4-openssl-dev libpng-dev libalure-dev
 ```
 
+====Fedora 20====
+
+```
+yum install gcc-c++ cmake boost-devel wxGTK-devel libcurl-devel libnotify-devel alure-devel openssl-devel
+```
+
 ====Gentoo====
 ```
 echo 'x11-libs/wxGTK X' >> /etc/portage/package.use
@@ -64,10 +70,10 @@ Check the currently used version:
 eselect wxwidgets list
 ```
 
-====Fedora 20====
-
+====Linux Mint 20.3====
+This will work for Linux Mint and maybe other Debian-based systems:
 ```
-yum install gcc-c++ cmake boost-devel wxGTK-devel libcurl-devel libnotify-devel alure-devel openssl-devel
+apt install build-essential cmake libwxgtk3.1-gtk3-dev libssl-dev libboost-thread-dev libboost-system-dev libboost-filesystem-dev libcurl4-openssl-dev libpng-dev libalure-dev
 ```
 
 ====Windows====
