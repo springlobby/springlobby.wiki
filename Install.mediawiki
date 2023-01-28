@@ -23,6 +23,11 @@ Your user settings, which are stored separately, will not be overwritten.
 Flathub aims to be the place to get and distribute apps for Linux. It is powered by Flatpak which allows Flathub apps to run on almost any Linux distribution.  
 
 If you don't have flatpak set up yet, follow the steps for your distribution on this setup page: https://flatpak.org/setup/
+
+<pre>
+flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+</pre>
+
 If you have flatpak installed, you can install springlobby with the following command:
 
 <pre>
