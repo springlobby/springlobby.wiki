@@ -30,3 +30,9 @@ flatpak install flathub com.springrts.SpringLobby
 </pre>
 
 https://flathub.org/apps/details/com.springrts.SpringLobby
+
+
+
+=Installing from Source=
+
+If you wish to install SpringLobby from source, please follow the [[InstallFromSource|installing from source guide]].
